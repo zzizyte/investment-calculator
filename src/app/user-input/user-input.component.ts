@@ -17,7 +17,6 @@ export class UserInputComponent {
   enteredDuration = '';
 
   onSubmit() {
-    console.log('button was pressed');
     const data: UserInputData = {
       initialInvestment: +this.enteredInitialInvestment,
       annualInvestment: +this.enteredAnnualInvestment,
@@ -25,9 +24,5 @@ export class UserInputComponent {
       duration: +this.enteredDuration,
     };
     this.submitForm.emit(data);
-    console.log(this.enteredInitialInvestment);
-    console.log(this.enteredAnnualInvestment);
-    console.log(this.enteredExpectedReturn);
-    console.log(this.enteredDuration);
   }
 }

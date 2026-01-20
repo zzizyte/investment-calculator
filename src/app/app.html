@@ -1,2 +1,5 @@
 <app-header />
-<app-user-input (submitForm)="calculateInvestmentResults($event)"/>
+<main>
+  <app-user-input (submitForm)="calculateInvestmentResults($event)" />
+  <app-investment-results [results]="calculatedAnnualData" />
+</main>
